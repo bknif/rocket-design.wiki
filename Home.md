@@ -11,6 +11,8 @@ Cryogenic propellants are loosely defined as fluids that are liquified at extrem
 #### Toxic Propellants
 There are many toxic propellants that can make handling extremely difficult. Examples of toxic propellants include Nitrogen Tetroxide (NTO), Unsymmetrical Dimethylhydrazine (UDMH), Red Fuming Nitic Acid (RFNA), White Fuming Nitric Acid (WFNA), and Hydrazine to name a few. These propellants pose a significant safety risk to people who handle them. As a word of advice, if you ever see a red cloud at a test/launch site, run.
 
+#### Hypergolic Propellants
+
 ### Material Selection
 Depending on the application, special materials may need to be considered. This becomes a problem typically with strong oxidizers. For example, High-Test Peroxide (HTP) can only be used with certain metals and composites, and even then it requires preparation to ensure that surfaces are properly protected. See [https://www.industrialspec.com/images/files/hydrogen-peroxide-material-compatibility-chart-from-ism.pdf](https://www.industrialspec.com/images/files/hydrogen-peroxide-material-compatibility-chart-from-ism.pdf) for a list of compatible materials for HTP as an example.
 
@@ -21,6 +23,6 @@ Depending on the application, special materials may need to be considered. This 
 
 #### Molecular Weight
 
-#### Combustion Temeratpure 
+#### Combustion Temerature 
 
 ### System Level Considerations
