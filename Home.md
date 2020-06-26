@@ -15,4 +15,12 @@ There are many toxic propellants that can make handling extremely difficult. Exa
 Depending on the application, special materials may need to be considered. This becomes a problem typically with strong oxidizers. For example, High-Test Peroxide (HTP) can only be used with certain metals and composites, and even then it requires preparation to ensure that surfaces are properly protected. See [https://www.industrialspec.com/images/files/hydrogen-peroxide-material-compatibility-chart-from-ism.pdf](https://www.industrialspec.com/images/files/hydrogen-peroxide-material-compatibility-chart-from-ism.pdf) for a list of compatible materials for HTP as an example.
 
 ### Performance Parameters
+#### Specific Impulse (Isp)
+
+#### Density
+
+#### Molecular Weight
+
+#### Combustion Temeratpure 
+
 ### System Level Considerations
