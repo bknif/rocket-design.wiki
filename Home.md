@@ -4,14 +4,15 @@
 -def.
 -mixture ratio
 ## Analysis
-### Handling Considerations
--cryo
--toxic
--hypergolic
-### Cycle Considerations
+### System Level Considerations
 Pressure-fed
 Expander
 Staged combustion
 -ORSC
 -FRSC
 -FFSC
+### Handling Considerations
+-cryo
+-toxic
+-hypergolic
+
